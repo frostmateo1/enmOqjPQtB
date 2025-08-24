@@ -1,0 +1,9 @@
+```python
+import random
+
+answers = ["Yes", "No", "Maybe", "Ask again later", "Outlook not so good"]
+
+random_answer = random.choice(answers)
+
+print("The magic 8-ball says:", random_answer)
+```
